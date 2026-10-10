@@ -1,1 +1,1 @@
-# Plannly
+# SLOTTED.tech
